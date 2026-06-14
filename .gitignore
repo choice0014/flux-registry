@@ -1,0 +1,7 @@
+frontend/
+backend/
+node_modules/
+.venv/
+.idea/
+.vscode/
+.gemini/

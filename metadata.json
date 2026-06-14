@@ -1,0 +1,42 @@
+{
+  "core_io": {
+    "name": "core_io",
+    "version": "1.0.0",
+    "description": "Flux+ Standard I/O library for console reading and writing.",
+    "category": "Core",
+    "author": "Flux+ Team",
+    "dependencies": []
+  },
+  "math_adv": {
+    "name": "math_adv",
+    "version": "1.2.0",
+    "description": "Advanced mathematics module including trigonometry and calculus helper functions.",
+    "category": "Math",
+    "author": "Flux+ Team",
+    "dependencies": ["core_io"]
+  },
+  "net_http": {
+    "name": "net_http",
+    "version": "0.9.5",
+    "description": "HTTP client and server utility modules for network programming.",
+    "category": "Network",
+    "author": "Flux+ Team",
+    "dependencies": ["core_io"]
+  },
+  "json_parser": {
+    "name": "json_parser",
+    "version": "1.1.0",
+    "description": "High-performance JSON serialization and deserialization module.",
+    "category": "Utility",
+    "author": "Flux+ Team",
+    "dependencies": []
+  },
+  "gui_lite": {
+    "name": "gui_lite",
+    "version": "0.8.0",
+    "description": "Lightweight graphical user interface library for desktop apps.",
+    "category": "GUI",
+    "author": "Community",
+    "dependencies": ["core_io", "math_adv"]
+  }
+}
